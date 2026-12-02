@@ -13,12 +13,7 @@ redirect_from:
   <p>
   I am an undergraduate student in Math and Information Engineering at The Chinese University of Hong Kong. During the summer of 2026, I was a visiting student intern at UC Berkeley, where I was honored to work with <a href="https://hybrid-robotics.berkeley.edu/koushil/">Prof. Koushil Sreenath</a>.
   </p>
-  <p>I am interested in
-  <strong>
-  (1) Learning Structured Dynamics and World Models,
-  (2) Planning and Control with Learned Models, and
-  (3) Autonomous Exploration and Skill Discovery.
-  </strong>
+  <p>I am interested in bridging classical control theory and learning-based methods to develop planning and control algorithms with safety and performance guarantees.
   </p>
 </section>
 
@@ -36,7 +31,7 @@ redirect_from:
         <h3>WMGuide: Guiding Diffusion Action Prior with Learned World Model for Humanoid Planning</h3>
         <p class="publication-authors"><strong>Jiaxu Zhou</strong>, Yiyang Shao, Yaokun Han, Yufeng Chi, Yakun Sophia Shao, Koushil Sreenath</p>
         <p class="publication-venue">Submitted to IEEE International Conference on Robotics and Automation (ICRA), 2027.</p>
-        <p class="publication-links"><a href="https://drive.google.com/file/d/1_jKZgI2fS34kIx-31c4A_0lvO9C_Ilbu/view?usp=sharing">Video</a></p>
+        <p class="publication-links"><a href="https://drive.google.com/file/d/1saQ-QnjYM3x3wmlru1nvfjt_9h8bNUjj/view?usp=sharing">Video</a></p>
       </div>
     </article>
 
