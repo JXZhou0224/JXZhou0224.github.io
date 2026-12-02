@@ -13,7 +13,7 @@ redirect_from:
   <p>
   I am an undergraduate student in Math and Information Engineering at The Chinese University of Hong Kong. During the summer of 2026, I was a visiting student intern at UC Berkeley, where I was honored to work with <a href="https://hybrid-robotics.berkeley.edu/koushil/">Prof. Koushil Sreenath</a>.
   </p>
-  <p>I am interested in bridging classical control theory and learning-based methods to develop planning and control algorithms with safety and performance guarantees.
+  <p>I am interested in bridging classical control theory and learning-based methods to develop planning and control algorithms for robots.
   </p>
 </section>
 
@@ -50,13 +50,13 @@ redirect_from:
 
     <article class="publication-item">
       <div class="publication-media" aria-label="Media placeholder for the PIMMUR Principles">
-        <span class="publication-badge">NHB Major Revision</span>
+        <span class="publication-badge">NHB Minor Revision</span>
         <img src="{{ '/images/teasers/pimmur.png' | relative_url }}" alt="Overview of biases examined by the PIMMUR Principles" loading="lazy">
       </div>
       <div class="publication-copy">
         <h3>The PIMMUR Principles: Ensuring Validity in Collective Behavior of LLM Societies</h3>
         <p class="publication-authors"><strong>Jiaxu Zhou*</strong>, Jen-Tse Huang*, Xuhui Zhou, Man Ho Lam, Xintao Wang, Hao Zhu, Wenxuan Wang, Maarten Sap</p>
-        <p class="publication-venue">Major revision at <em>Nature Human Behaviour</em>, 2026.</p>
+        <p class="publication-venue">Minor revision at <em>Nature Human Behaviour</em>, 2026.</p>
         <p class="publication-links"><a href="https://arxiv.org/abs/2509.18052">Paper</a><span aria-hidden="true">·</span><a href="https://github.com/JXZhou0224/PIMMUR">Code</a></p>
       </div>
     </article>
